@@ -1,75 +1,32 @@
+### Hi, I'm building at the intersection of security and applied AI 👋
 
-<!-- <p align="center">
-   Typing SVG by DenverCoder1 - https://github.com/DenverCoder1/readme-typing-svg 
-  <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.demolab.com/?lines=I'm+Gabriela;Love+learning+new+things; Welcome+to+my+github&font=Petrona%20Code&center=true&width=940&height=45&color=97fa0c&vCenter=true&pause=1000&size=38" /></a>
-</p> -->
+Ex smart contract security researcher → now building AI agents & automation for companies.
 
-## About me 
-- 👋 Hi, I'm Gabi.
-- 🚀 Web3 Builder | Solidity
-- 🔐 Smart Contract Security Researcher
-- 🌱 I'm currently working as a auditor.
-- 🎯 2023 Goals: top 100 code4rena. ✔️
-- 📫 You can reach me on [twitter](https://twitter.com/catellatech) 
+I care about systems that actually get used — not demos, not theory. If it doesn't ship and doesn't hold up under real conditions, it doesn't count.
 
-## Web3 Security 
+---
 
-### Audits
+### 🛡️ Background — catellaTech
 
-- Warden at [Code4rena](https://code4rena.com/@catellatech) and Independent Smart Contract Security Researcher 
+Founder of **catellaTech**, a smart contract security research team focused on Solidity and Web3 security.
 
-### Solidity CTF Solutions & Writeups
+- 🏆 Active Warden at [Code4rena](https://code4rena.com) — Top 100 global leaderboard (2023), #274 all-time
+- 🔍 Helped secure **37 projects**, with validated High and Medium severity findings
+- 🎯 Solved challenges across Ethernaut, Damn Vulnerable DeFi, and Capture The Ether CTFs
+- 📚 Trained through Secureum, Cyfrin, and other security-focused programs
 
-- [Damn Vulnerable DeFi CTF](https://github.com/catellaTech/DAMN-VULNERABLE-DEFI-CTF)
-- [Capture The Ether CTF](https://github.com/catellaTech/CAPTURE-THE-ETHER-CTF)
-- [Ethernaut CTF](https://github.com/catellaTech/ETHERNAUT-CTF)
+---
 
-<!-- <ul aling="justify"> -->
-<!-- <li> 👀 I’m interested in the web3 space and all the innovation there.</li>
-<li> 💞️ I’m looking to collaborate on startups which wanna change the life of our society with help blockchain tech. </li>
-<li> ⚡ Fun fact: I love to entrepreneur, sports and meet passionate people.</li>
-<li> 🎯 2022 Goals: Keeping learning more about web3. </li>
-</ul> 
-<!-- <br> -->
+### 🤖 What I'm building now
 
+Currently building **AI agents & automation for companies** — applying the same rigor I used auditing contracts (finding what breaks, what's exploitable, what doesn't hold up) to designing agents that actually work in production, not just in a demo.
 
+- Exploring vertical-specific automation (sales follow-up, support, ops) over generic horizontal tools
+- Validating hands-on with real processes before building anything "scalable"
+- Learning and building in public as I go
 
-<br>
-<h2 align="center"> How to reach me 📫</h2> 
-<h3 align="center">I'm excited I get to build, learn, and create! Feel free to message me: </h3>  
-<div align="center">
+---
 
- <p align="center">
-<a href="https://twitter.com/catellatech">
-  <img align="center" alt="Ajay's Twitter" width="28px"  src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />
-</a>
-<a href="https://github.com/gab0071">
-  <img align="center" alt="Ajay's Github" width="28px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/github.svg" />
-</a>
-<a href="https://t.me/zeroxmadmax">
-  <img align="center" alt="Ajay's Telegram" width="28px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/telegram.svg" />
-</a>
-<a href="mailto:catellatech@gmail.com">
-  <img align="center" alt="Ajay's Telegram" width="28px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/gmail.svg" />
-</a>   
-</p>                                      
-</div>
+### 📫 Let's talk
 
-
-<br />
-<!-- 
-**gab0071/gab0071** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact:
-🖤 ...
- -->
+If you're exploring how AI agents can actually save your team time (not just add another tool), reach out.
